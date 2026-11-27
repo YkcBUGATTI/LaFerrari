@@ -1,0 +1,10 @@
+{
+  "name": "LaFerrari · hypercar.site",
+  "short_name": "LaFerrari",
+  "description": "Ferrari LaFerrari 2013 HY-KERS V12 Flagship — 963 cv, 9,250 rpm, Aperta, FXX K & FXX K Evo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050506",
+  "theme_color": "#050506",
+  "lang": "zh-CN"
+}

@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaFerrari · Project F150 技术档案</title>
+  <meta name="description" content="法拉利 LaFerrari（代号 F150）技术档案：6.3 升自然吸气 V12 并联 120 kW HY-KERS 电机，综合输出 963 cv，最高转速 9,250 rpm，Fiorano 单圈 1:19.70，公路版共生产 708 台。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LaFerrari · Project F150 技术档案">
+  <meta property="og:description" content="963 cv HY-KERS V12 · 9,250 rpm 红线 · 1:19.70 Fiorano · 499 台硬顶、209 台 Aperta、1,050 cv FXX K Evo。">
+  <meta property="og:image" content="https://laferrari.hypercar.site/assets/img/hero-symmetrical-1920.webp">
+  <meta property="og:url" content="https://laferrari.hypercar.site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" type="image/webp" href="assets/img/laferrari-logo-640.webp">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/tokens.css?v=29bb6a29">
+  <link rel="stylesheet" href="css/base.css?v=1bf2da56">
+  <link rel="stylesheet" href="css/sections.css?v=d551cb30">
+  <link rel="stylesheet" href="shared/v1/motion.css?v=5c894747">
+  <script src="shared/v1/lang.js?v=cc2024b6" data-strategy="ip" data-key="laferrari-lang" data-fallback="ipinfo" data-direction="both" data-zh="index.html" data-en="en.html" defer></script>
+  <link rel="canonical" href="https://laferrari.hypercar.site/">
+  <link rel="alternate" hreflang="zh-CN" href="https://laferrari.hypercar.site/">
+  <link rel="alternate" hreflang="en" href="https://laferrari.hypercar.site/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://laferrari.hypercar.site/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Car","name":"Ferrari LaFerrari","brand":{"@type":"Brand","name":"Ferrari"},"model":"LaFerrari","url":"https://laferrari.hypercar.site/","description":"6.3 升自然吸气 V12 并联 HY-KERS 混合动力旗舰跑车","productionDate":"2013","image":"https://laferrari.hypercar.site/assets/img/hero-symmetrical-1920.webp","additionalProperty":[{"@type":"PropertyValue","name":"综合功率","value":"963 cv"},{"@type":"PropertyValue","name":"最高车速","value":">350 km/h"},{"@type":"PropertyValue","name":"限量生产","value":"499 台"}]}
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#hero">跳至正文</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__spine"><div class="preloader__fill"></div></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <button class="menu-trigger" id="menuBtn" type="button" aria-expanded="false" aria-controls="indexOverlay">
+      <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+      <span>菜单</span>
+    </button>
+
+    <a class="brand-center" href="#hero" aria-label="LaFerrari 回到顶部">
+      <i class="brand-center__dot" aria-hidden="true"></i>
+      <span>LaFerrari</span>
+    </a>
+
+    <a class="lang-link lang-btn" lang="en" hreflang="en" href="en.html">EN</a>
+  </div>
+</header>
+
+<div class="scroll-spine" aria-hidden="true"><div class="scroll-spine__fill" id="scrollSpineFill"></div></div>
+
+<div class="index-overlay" id="indexOverlay" hidden>
+  <div class="index-overlay__top">
+    <span class="index-overlay__brand">FERRARI · PROJECT F150</span>
+    <button class="close-btn" id="closeMenuBtn" type="button">关闭 ESC</button>
+  </div>
+  <nav class="index-overlay__nav" aria-label="章节目录">
+    <a class="index-link" href="#hero"><span class="index-link__title">序幕</span><span class="index-link__en">LaFERRARI · 2013</span></a>
+    <a class="index-link" href="#manifesto"><span class="index-link__title">项目立项 · 传承</span><span class="index-link__en">PROJECT F150 · ENZO</span></a>
+    <a class="index-link" href="#design"><span class="index-link__title">造型比例</span><span class="index-link__en">CENTRO STILE · MANTA</span></a>
+    <a class="index-link" href="#hykers"><span class="index-link__title">HY-KERS 混动系统</span><span class="index-link__en">9,250 RPM TELEMETRY</span></a>
+    <a class="index-link" href="#aero"><span class="index-link__title">主动空气动力学</span><span class="index-link__en">AERO · FIORANO 1:19.70</span></a>
+    <a class="index-link" href="#monocoque"><span class="index-link__title">单体壳 · 座舱</span><span class="index-link__en">RORY BYRNE · 41:59</span></a>
+    <a class="index-link" href="#aperta"><span class="index-link__title">LaFerrari Aperta</span><span class="index-link__en">2016 PARIS · 209 CARS</span></a>
+    <a class="index-link" href="#xx-programme"><span class="index-link__title">FXX K · Evo</span><span class="index-link__en">CORSE CLIENTI · 1,050 CV</span></a>
+    <a class="index-link" href="#specs"><span class="index-link__title">技术规格</span><span class="index-link__en">SPECIFICATIONS · 708</span></a>
+  </nav>
+  <div class="index-overlay__foot">
+    <span>马拉内罗制造 · 2013–2018</span>
+    <a class="index-overlay__portal" href="https://www.hypercar.site" target="_blank" rel="noopener">HYPERCAR.SITE 门户 →</a>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCap" hidden>
+  <button class="lightbox__close" id="lightboxClose" type="button">关闭 ESC</button>
+  <img class="lightbox__img" id="lightboxImg" src="assets/img/hero-studio-half-1440.webp" width="1440" height="840" alt="">
+  <p class="lightbox__cap" id="lightboxCap"></p>
+</div>
+
+<main>
+
+<!-- =========================================================================
+     01. #hero · 100svh Monumental Studio Opening
+     ========================================================================= -->
+<section class="hero" id="hero">
+  <video class="hero__media" data-parallax muted loop playsinline preload="none" poster="assets/img/hero-studio-half-1440.webp" width="1280" height="646">
+    <source src="assets/video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__lockup">
+    <h1 class="hero__title">LaFerrari</h1>
+    <p class="hero__sub">6.3&nbsp;升自然吸气 V12 · <span class="nowrap">HY-KERS 963&nbsp;匹</span> · 限量 499&nbsp;台</p>
+    <a class="hero__cue" href="#manifesto" aria-label="向下浏览"></a>
+  </div>
+</section>
+
+<!-- =========================================================================
+     02. #manifesto · Scroll-Lit Thesis, Static Triad & Heritage Split
+     ========================================================================= -->
+<section id="manifesto">
+  <div class="manifesto-intro">
+    <div class="wrap">
+      <p class="manifesto__statement">
+        <span class="manifesto__line">6.3&nbsp;升自然吸气 V12，并联 F1 HY-KERS 电机。</span>
+        <span class="manifesto__line">综合输出 963&nbsp;cv，法拉利首款公路混合动力旗舰。</span>
+      </p>
+
+      <div class="manifesto__triad reveal-stagger">
+        <div class="triad-item">
+          <b class="tnum">963<em>cv</em></b>
+          <span>800&nbsp;cv V12 并联 163&nbsp;cv 电机</span>
+        </div>
+        <div class="triad-item">
+          <b class="tnum">9,250<em>rpm</em></b>
+          <span>最高断油转速 · 综合扭矩 &gt;900 N·m</span>
+        </div>
+        <div class="triad-item">
+          <b class="tnum">1:19.70</b>
+          <span>Fiorano 试车场单圈 · 较 Enzo 快 5&nbsp;秒</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="seamless-dark">
+    <div class="wrap">
+      <div class="heritage-split">
+        <figure class="heritage-split__media reveal-curtain" tabindex="0" role="button" data-lightbox data-lightbox-dark
+          data-lightbox-src="assets/img/origin-enzo-1440.webp"
+          data-lightbox-alt="2002 年法拉利前任旗舰 Enzo 车头鼻锥局部"
+          data-lightbox-cap="2002 Ferrari Enzo — LaFerrari 前任旗舰，首次将 F1 鼻锥气动布局引入公路车型。">
+          <img src="assets/img/origin-enzo-1440.webp" srcset="assets/img/origin-enzo-800.webp 800w, assets/img/origin-enzo-1440.webp 1440w" sizes="(max-width: 980px) 100vw, 54vw" width="1440" height="1300" alt="2002 年法拉利前任旗舰 Enzo 车头鼻锥局部" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="heritage-split__body reveal-fade">
+          <span class="heritage-split__kicker">PROJECT F150 · 2013 GENEVA</span>
+          <h2 class="sec-heading">项目代号 F150</h2>
+          <p class="sec-sub">内部代号 F150，正式发布未沿用人名、地名或数字后缀，径直定名 LaFerrari。自 1973&nbsp;年 Dino 308 GT4 后，首次由法拉利内部设计中心独立定稿外型。</p>
+
+          <blockquote class="heritage-split__quote">
+            <p>“LaFerrari 是超级跑车与 F1 单座赛车真正相遇的地方。”</p>
+            <cite>FERRARI · 2013 日内瓦车展</cite>
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="lineage-cols hairline-draw reveal-stagger">
+        <article class="lineage-col">
+          <div class="lineage-col__meta"><span>2002 前任旗舰</span><span>FERRARI ENZO</span></div>
+          <h3>Ferrari Enzo</h3>
+          <p>将 F1 鼻锥空动、碳纤维车体引入跃马公路旗舰。LaFerrari 较 Enzo 重心再降 35&nbsp;mm，Fiorano 单圈快 5&nbsp;秒。</p>
+        </article>
+        <article class="lineage-col">
+          <div class="lineage-col__meta"><span>2011 选型周期</span><span>9 → 5 → 2</span></div>
+          <h3>Manta 方案终选</h3>
+          <p>2011&nbsp;年 9 套方案缩至 5 套（Centro Stile 3 席、Pininfarina 2 席），终选 Manta 与 Tensostruttura 两台模型，量产车源自低鼻前移 Manta。</p>
+        </article>
+        <article class="lineage-col is-active">
+          <div class="lineage-col__meta"><span>2013 量产序列</span><span>499 + 1&nbsp;台</span></div>
+          <h3>LaFerrari</h3>
+          <p>硬顶版限量 499&nbsp;台。2016&nbsp;年 12 月增造第 500&nbsp;台慈善义拍，以 700&nbsp;万美元成交，全额捐助意大利中部震后重建。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     03. #design · Centro Stile Ferrari Studio Film & High-Res Elevations
+     ========================================================================= -->
+<section id="design">
+  <div class="cinema-stage" data-stage="design">
+    <div class="cinema-stage__layer is-active" data-layer="film">
+      <video class="cinema-stage__media" muted loop playsinline preload="none" poster="assets/img/hero-symmetrical-1920.webp" width="1280" height="720">
+        <source src="assets/video/design-studio.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="cinema-stage__layer" data-layer="whole">
+      <img src="assets/img/hero-symmetrical-1920.webp" srcset="assets/img/hero-symmetrical-960.webp 960w, assets/img/hero-symmetrical-1920.webp 1920w" sizes="100vw" width="1920" height="1120" alt="LaFerrari 正前方对称造型及前悬比例" loading="lazy" decoding="async">
+    </div>
+    <div class="cinema-stage__layer" data-layer="nose">
+      <img src="assets/img/nose-macro-1200.webp" srcset="assets/img/nose-macro-760.webp 760w, assets/img/nose-macro-1200.webp 1200w" sizes="100vw" width="1200" height="1083" alt="LaFerrari 中央悬空鼻锥及前冷却进气道" loading="lazy" decoding="async">
+    </div>
+
+    <div class="cinema-stage__veil" aria-hidden="true"></div>
+
+    <div class="cinema-stage__content">
+      <div class="cinema-stage__copy">
+        <h2 class="sec-heading" data-stage-title>Centro Stile 造型比例</h2>
+        <p class="sec-sub" data-stage-copy>4,702 × 1,992 × 1,116&nbsp;mm，轴距 2,650&nbsp;mm。自 1973&nbsp;年 Dino 308 GT4 后，法拉利内部设计中心首次独立主持旗舰外观定稿。</p>
+      </div>
+
+      <div class="stage-tabs" role="tablist" aria-label="LaFerrari 造型视角切换">
+        <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-target="film"
+          data-title="Centro Stile 造型比例"
+          data-copy="4,702 × 1,992 × 1,116 mm，轴距 2,650 mm。自 1973 年 Dino 308 GT4 后，法拉利内部设计中心首次独立主持旗舰外观定稿。">影棚实拍</button>
+        <button class="stage-tab" type="button" role="tab" aria-selected="false" data-target="whole"
+          data-title="前移座舱 · 整车对称"
+          data-copy="乘员舱前移缩短前悬，为后方 6.3 升 V12 与 60 公斤高压电池腾出纵深，整车沿 Manta 比例定型。">整车对称</button>
+        <button class="stage-tab" type="button" role="tab" aria-selected="false" data-target="nose"
+          data-title="中央悬空鼻锥"
+          data-copy="借鉴 F1 鼻锥几何，碳纤维纵柱托起前鼻，将迎风气流分流至平直底板与前舱散热器。">悬空鼻锥</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     04. #hykers · Dual-Canvas HY-KERS Telemetry Workbench + Performance Metrics
+     ========================================================================= -->
+<section class="hykers-float" id="hykers">
+  <div class="wrap">
+    <div class="hykers-head">
+      <h2 class="sec-heading">HY-KERS 混动系统</h2>
+      <p class="sec-sub">6.3&nbsp;升自然吸气 V12 负责高转线性输出，120&nbsp;kW 电机专注低转扭矩补偿，不取代内燃机。</p>
+    </div>
+
+    <div class="lab-stage-float">
+      <div class="lab-car-wrap">
+        <img src="assets/img/silhouette-rim-1246.webp" srcset="assets/img/silhouette-rim-800.webp 800w, assets/img/silhouette-rim-1246.webp 1246w" sizes="(max-width: 980px) 100vw, 44vw" width="1246" height="850" alt="LaFerrari 暗夜侧面轮廓与气流走向示意图" loading="lazy" decoding="async">
+        <canvas id="hykersFlowCanvas" aria-hidden="true"></canvas>
+        <div class="lab-stage-status" id="labStageStatus">
+          <span class="lab-status-dot" aria-hidden="true"></span>
+          <span id="labBadgeText">STRADA · 5400 RPM</span>
+        </div>
+      </div>
+
+      <div class="lab-curve-wrap">
+        <canvas id="hykersCanvas" aria-label="V12 与 HY-KERS 双路功率曲线交互图谱"></canvas>
+      </div>
+    </div>
+
+    <div class="lab-telemetry" aria-live="polite">
+      <div>
+        <span class="hud-lbl">6.3L V12 引擎</span>
+        <strong class="hud-val tnum" id="hudV12">526<em>cv</em></strong>
+      </div>
+      <div>
+        <span class="hud-lbl">HY-KERS 电机</span>
+        <strong class="hud-val is-accent tnum" id="hudMotor">+154<em>cv</em></strong>
+      </div>
+      <div>
+        <span class="hud-lbl">综合功率</span>
+        <strong class="hud-val tnum" id="hudTotal">680<em>cv</em></strong>
+      </div>
+      <div>
+        <span class="hud-lbl">综合扭矩</span>
+        <strong class="hud-val tnum" id="hudTorque">906<em>N·m</em></strong>
+      </div>
+      <div>
+        <span class="hud-lbl">推算车速 / 挡位</span>
+        <strong class="hud-val tnum" id="hudSpeed">190<em>km/h</em> · 4&nbsp;挡</strong>
+      </div>
+    </div>
+
+    <div class="lab-rail" role="toolbar" aria-label="HY-KERS 模式与控制器">
+      <button class="rail-btn is-active" type="button" data-hykers-mode="strada" aria-pressed="true">STRADA · 963&nbsp;cv</button>
+      <button class="rail-btn" type="button" data-hykers-mode="qualify" aria-pressed="false">QUALIFY · 1,050&nbsp;cv</button>
+      <button class="rail-btn" type="button" data-hykers-mode="longrun" aria-pressed="false">LONG RUN</button>
+      <button class="rail-btn" type="button" data-hykers-mode="charge" aria-pressed="false">FAST CHARGE</button>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <button class="rail-btn rail-btn--action is-active" id="compareNaBtn" type="button" aria-pressed="true">V12 纯机对照</button>
+      <button class="rail-btn rail-btn--action" id="hykersSweepBtn" type="button" aria-pressed="false">▲ 模拟拉转</button>
+    </div>
+
+    <div class="dock-slider-wrap">
+      <span class="slider-bound">900 <em>rpm</em></span>
+      <input class="range-hairline" id="rpmSlider" type="range" min="900" max="9250" step="25" value="5400" aria-label="调节引擎转速">
+      <span class="slider-bound"><strong class="tnum" id="hudRpm">5,400&nbsp;rpm</strong> / 9,250</span>
+    </div>
+    <p class="dock-hint">拖动曲线或滑块查看 9,250&nbsp;rpm 功率叠加，900&nbsp;rpm 怠速归 N 挡。</p>
+  </div>
+</section>
+
+<div class="perf-band">
+  <div class="wrap">
+    <div class="perf-strip reveal-stagger">
+      <div class="perf-metric"><b class="tnum">2.9<em>s</em></b><span>0–100&nbsp;km/h</span></div>
+      <div class="perf-metric"><b class="tnum">&lt;7.0<em>s</em></b><span>0–200&nbsp;km/h</span></div>
+      <div class="perf-metric"><b class="tnum">15<em>s</em></b><span>0–300&nbsp;km/h</span></div>
+      <div class="perf-metric"><b class="tnum">&gt;350<em>km/h</em></b><span>最高车速</span></div>
+      <div class="perf-metric"><b class="tnum">−40<em>%</em></b><span>油耗降低幅度</span></div>
+    </div>
+
+    <div class="quote-band" style="padding-bottom:0;">
+      <blockquote class="quote-clean reveal-fade">
+        <p>“电机填补的是低转速下的扭矩空白，而非取代 V12 发动机。”</p>
+        <cite>HY-KERS · MARANELLO POWERTRAIN</cite>
+      </blockquote>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================================
+     05. #aero · Active Aerodynamics, Spatial Aero Pins & Fiorano Plate
+     ========================================================================= -->
+<section id="aero">
+  <div class="cinema-stage cinema-stage--compact">
+    <video class="cinema-stage__media" data-parallax muted loop playsinline preload="none" poster="assets/img/poster-aero.webp" width="1280" height="720">
+      <source src="assets/video/aero.mp4" type="video/mp4">
+    </video>
+    <div class="cinema-stage__veil" aria-hidden="true"></div>
+    <div class="cinema-stage__content">
+      <div class="cinema-stage__copy reveal-fade">
+        <h2 class="sec-heading">主动空气动力学</h2>
+        <p class="sec-sub">气动效率系数近 3.0。前后主动翼片依车速与纵横向 G 值实时调角，兼顾低阻与制动下压力。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cinema-stage" data-stage="aero">
+    <img class="cinema-stage__media" src="assets/img/track-side-motion-1246.webp" srcset="assets/img/track-side-motion-800.webp 800w, assets/img/track-side-motion-1246.webp 1246w" sizes="100vw" width="1246" height="840" alt="LaFerrari 高速侧面动态气动流场及三处主动空气部件位置" loading="lazy" decoding="async">
+
+    <button class="aero-pin is-active" type="button" style="left: 9%; top: 70%;" data-target="intake" aria-label="查看前底盘导流">01</button>
+    <button class="aero-pin" type="button" style="left: 63%; top: 57%;" data-target="ram" aria-label="查看后轮拱冲压">02</button>
+    <button class="aero-pin" type="button" style="left: 94%; top: 61%;" data-target="diffuser" aria-label="查看主动尾翼">03</button>
+
+    <div class="cinema-stage__veil" aria-hidden="true"></div>
+
+    <div class="cinema-stage__content">
+      <div class="cinema-stage__copy">
+        <h2 class="sec-heading" data-stage-title>前底盘导流</h2>
+        <p class="sec-sub" data-stage-copy>前底盘导流翼片联动平直碳纤底板，实时调节前后下压力配比，重刹入弯稳守气流贴附。</p>
+      </div>
+
+      <div class="stage-tabs" role="tablist" aria-label="主动空气动力学热点切换">
+        <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-target="intake"
+          data-title="前底盘导流"
+          data-copy="前底盘导流翼片联动平直碳纤底板，实时调节前后下压力配比，重刹入弯稳守气流贴附。">01 · 前底盘导流</button>
+        <button class="stage-tab" type="button" role="tab" aria-selected="false" data-target="ram"
+          data-title="后轮拱冲压"
+          data-copy="后轮拱前缘进气道利用高速冲压效应为歧管增压，高速段为 V12 额外提供 +5 cv。">02 · 冲压 +5&nbsp;cv</button>
+        <button class="stage-tab" type="button" role="tab" aria-selected="false" data-target="diffuser"
+          data-title="主动尾翼"
+          data-copy="伸缩尾翼联动底部扩散器翼片毫秒响应，缩短制动距离 30 米，Fiorano 单圈定格 1:19.70。">03 · 主动尾翼</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="aero-strip">
+    <div class="wrap aero-strip-grid reveal-stagger">
+      <div class="aero-strip-item"><b class="aero-num tnum">接近 3.0</b><span>气动效率系数</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">−30<em>m</em></b><span>主动空力制动距离缩减</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">+5<em>cv</em></b><span>后轮拱高速冲压增压</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">1:19.70</b><span>Fiorano 试车场单圈</span></div>
+    </div>
+  </div>
+
+  <figure class="fullbleed-photo reveal-fade">
+    <img data-parallax src="assets/img/track-kerb-1246.webp" srcset="assets/img/track-kerb-800.webp 800w, assets/img/track-kerb-1246.webp 1246w" sizes="100vw" width="1246" height="840" alt="LaFerrari 在 Fiorano 赛道高速压过路肩" loading="lazy" decoding="async">
+    <div class="fullbleed-photo__veil" aria-hidden="true"></div>
+    <figcaption class="fullbleed-photo__cap">
+      <p class="fullbleed-photo__note">Fiorano 单圈 1:19.70 · 配备 Brembo 前 398 / 后 380&nbsp;mm 碳陶瓷制动系统</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- =========================================================================
+     06. #monocoque · F1 Chassis Morph Film, Monocoque Showcase & Cockpit Split
+     ========================================================================= -->
+<section id="monocoque">
+  <div class="cinema-stage cinema-stage--compact">
+    <video class="cinema-stage__media" data-parallax muted loop playsinline preload="none" poster="assets/img/poster-monocoque.webp" width="1280" height="646">
+      <source src="assets/video/monocoque-tub.mp4" type="video/mp4">
+    </video>
+    <div class="cinema-stage__veil" aria-hidden="true"></div>
+    <div class="cinema-stage__content">
+      <div class="cinema-stage__copy reveal-fade">
+        <h2 class="sec-heading">碳纤维单体壳</h2>
+        <p class="sec-sub">由缔造 11&nbsp;台 F1 世界冠军赛车的 Rory Byrne 主导，桶椅直接模压进单体壳，复刻 F1 坐姿。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chassis-strip">
+    <div class="wrap chassis-strip-grid reveal-stagger">
+      <div class="chassis-stat">
+        <b class="tnum">11<em>座</em></b>
+        <span>Rory Byrne 主导 · F1 世界冠军底盘履历</span>
+      </div>
+      <div class="chassis-stat">
+        <b class="tnum">60<em>kg</em></b>
+        <span>座舱后方高压电池组重量</span>
+      </div>
+      <div class="chassis-stat">
+        <b class="tnum">41:59</b>
+        <span>前后轴静态重量配比</span>
+      </div>
+      <div class="chassis-stat">
+        <b class="tnum">−35<em>mm</em></b>
+        <span>整车重心较 Enzo 降低幅度</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="monocoque-band">
+    <div class="wrap">
+      <div class="monocoque-split">
+        <figure class="monocoque-split__media reveal-curtain" tabindex="0" role="button" data-lightbox data-lightbox-dark
+          data-lightbox-src="assets/img/cockpit-full-1161.webp"
+          data-lightbox-alt="LaFerrari 碳纤维单体壳固定座椅座舱及方向盘"
+          data-lightbox-cap="固定式单体壳座舱 — Fernando Alonso、Felipe Massa 参与驾驶坐姿标定。">
+          <img src="assets/img/cockpit-full-1161.webp" srcset="assets/img/cockpit-full-760.webp 760w, assets/img/cockpit-full-1161.webp 1161w" sizes="(max-width: 980px) 100vw, 52vw" width="1161" height="840" alt="LaFerrari 碳纤维单体壳固定座椅座舱及方向盘" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="monocoque-split__body reveal-fade">
+          <h2 class="sec-heading">单体壳一体式座椅</h2>
+          <p class="sec-sub">桶椅直接模压于单体壳内并省去滑轨，坐姿经 F1 车手 Fernando Alonso 与 Felipe Massa 标定，改为电动方向盘与滑动踏板调节。</p>
+
+          <div class="arch-ledger-rows reveal-stagger">
+            <div class="arch-ledger-row">
+              <span>单体壳结构主导</span>
+              <b>Rory Byrne · 4 种碳纤维层压</b>
+            </div>
+            <div class="arch-ledger-row">
+              <span>前后悬架形式</span>
+              <b>前双叉臂 · 后多连杆</b>
+            </div>
+            <div class="arch-ledger-row">
+              <span>公路标配轮胎</span>
+              <b class="tnum">Pirelli P-Zero 265/30 R19 · 345/30 R20</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     07. #aperta · LaFerrari Aperta (2016 Paris)
+     ========================================================================= -->
+<section id="aperta">
+  <div class="cinema-stage" data-stage="aperta">
+    <div class="cinema-stage__layer is-active" data-layer="overhead">
+      <img src="assets/img/aperta-overhead-1920.webp" srcset="assets/img/aperta-overhead-960.webp 960w, assets/img/aperta-overhead-1920.webp 1920w" sizes="100vw" width="1920" height="1120" alt="LaFerrari Aperta 正上方俯视敞篷座舱及 V12 引擎盖" loading="lazy" decoding="async">
+    </div>
+    <div class="cinema-stage__layer" data-layer="circuit">
+      <img src="assets/img/aperta-circuit-1200.webp" srcset="assets/img/aperta-circuit-800.webp 800w, assets/img/aperta-circuit-1200.webp 1200w" sizes="100vw" width="1200" height="628" alt="LaFerrari Aperta 赛道高速弯道动态" loading="lazy" decoding="async">
+    </div>
+
+    <div class="cinema-stage__veil" aria-hidden="true"></div>
+
+    <div class="cinema-stage__content">
+      <div class="cinema-stage__copy">
+        <h2 class="sec-heading" data-stage-title>LaFerrari Aperta</h2>
+        <p class="sec-sub" data-stage-copy>2016&nbsp;年 9 月巴黎车展发布，纪念法拉利成立 70&nbsp;周年（1947–2017），限量 209&nbsp;台，搭载同源 963&nbsp;cv HY-KERS 动力系统。</p>
+      </div>
+
+      <div class="stage-tabs" role="tablist" aria-label="LaFerrari Aperta 视角切换">
+        <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-target="overhead"
+          data-title="LaFerrari Aperta"
+          data-copy="2016 年 9 月巴黎车展发布，纪念法拉利成立 70 周年（1947–2017），限量 209 台，搭载同源 963 cv HY-KERS 动力系统。">俯视座舱</button>
+        <button class="stage-tab" type="button" role="tab" aria-selected="false" data-target="circuit"
+          data-title="等值抗扭刚度"
+          data-copy="去顶后补强碳纤维侧梁，重调蝶翼门开角与散热器倾角，抗扭刚度与风阻系数均持平硬顶版。2017 年末台慈善拍出 830 万欧元。">赛道动态</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="aero-strip">
+    <div class="wrap aero-strip-grid reveal-stagger">
+      <div class="aero-strip-item"><b class="aero-num tnum">209<em>台</em></b><span>70&nbsp;周年纪念敞篷限量配额</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">963<em>cv</em></b><span>同源 6.3L V12 + HY-KERS</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">同等刚度</b><span>无顶状态保持硬顶级抗扭、风阻</span></div>
+      <div class="aero-strip-item"><b class="aero-num tnum">€8.3<em>M</em></b><span>2017 末台慈善拍卖成交价</span></div>
+    </div>
+  </div>
+
+  <figure class="fullbleed-photo reveal-fade">
+    <img data-parallax src="assets/img/aperta-alpine-1168.webp" srcset="assets/img/aperta-alpine-760.webp 760w, assets/img/aperta-alpine-1168.webp 1168w" sizes="100vw" width="1168" height="840" alt="红色 LaFerrari Aperta 行驶于山谷公路" loading="lazy" decoding="async">
+    <div class="fullbleed-photo__veil" aria-hidden="true"></div>
+    <figcaption class="fullbleed-photo__cap">
+      <p class="fullbleed-photo__note">标配碳纤硬顶与软顶 · 重调车门、散热器倾角，无顶风阻持平硬顶版</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- =========================================================================
+     08. #xx-programme · Corse Clienti XX Track Lab + 2-Up Plates + 4-Slide Filmstrip
+     ========================================================================= -->
+<section id="xx-programme">
+  <div class="light-gallery" data-theme="light">
+    <div class="wrap">
+      <h2 class="sec-heading reveal-fade">FXX K · Evo 赛道实验室</h2>
+
+      <div class="arch-gallery-light__nav" role="tablist" aria-label="XX 赛道计划车型版本">
+        <button class="stage-tab stage-tab--onlight is-active" type="button" role="tab" aria-selected="true"
+          data-xx-tab="evo"
+          data-src="assets/img/fxxkevo-hotspot-white-1600.webp"
+          data-srcset="assets/img/fxxkevo-hotspot-white-960.webp 960w, assets/img/fxxkevo-hotspot-white-1600.webp 1600w"
+          data-alt="2017 年 Ferrari FXX K Evo 纯白影棚四分之三视角"
+          data-cap="2017 Ferrari FXX K Evo — 下压力较 FXX K 提升 23%，较公路版提升 75%，极速时超过 830 kg">2017 · FXX K Evo</button>
+        <button class="stage-tab stage-tab--onlight" type="button" role="tab" aria-selected="false"
+          data-xx-tab="fxxk"
+          data-src="assets/img/fxxk-87-track-1200.webp"
+          data-srcset="assets/img/fxxk-87-track-800.webp 800w, assets/img/fxxk-87-track-1200.webp 1200w"
+          data-alt="2014 年 87 号红色 Ferrari FXX K 赛道行驶侧面"
+          data-cap="2014 Ferrari FXX K — V12 860 cv + 电机 190 cv = 1,050 cv，限量 40 台">2014 · FXX K</button>
+      </div>
+
+      <div class="xx-hero-spread">
+        <figure class="xx-studio-frame reveal-curtain" id="xxStudioWrap" tabindex="0" role="button" data-lightbox
+          data-lightbox-src="assets/img/fxxkevo-hotspot-white-1600.webp"
+          data-lightbox-alt="2017 年 Ferrari FXX K Evo 纯白影棚四分之三视角"
+          data-lightbox-cap="2017 Ferrari FXX K Evo — 下压力较 FXX K 提升 23%，较公路版提升 75%，极速时超过 830 kg">
+          <img id="xxStudioImg" src="assets/img/fxxkevo-hotspot-white-1600.webp" srcset="assets/img/fxxkevo-hotspot-white-960.webp 960w, assets/img/fxxkevo-hotspot-white-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 54vw" width="1600" height="1000" alt="2017 年 Ferrari FXX K Evo 纯白影棚四分之三视角" loading="lazy" decoding="async">
+        </figure>
+
+        <div>
+          <div class="xx-panel" data-xx-panel="evo">
+            <h3 class="sec-heading">空力进化套件 · 下压力 +23%</h3>
+            <p class="sec-sub">2017&nbsp;年 10 月面向 FXX K 车主发布。轴距 2,665&nbsp;mm、车高 1,116&nbsp;mm；双片尾翼配纵鳍，下压力较 FXX K 增 23%、较公路版增 75%。</p>
+            <div class="xx-triad">
+              <div class="xx-stat"><b class="tnum">+23<em>%</em></b><span>较 FXX K 下压力增幅</span></div>
+              <div class="xx-stat"><b class="tnum">640<em>kg</em></b><span>200&nbsp;km/h 实测下压力</span></div>
+              <div class="xx-stat"><b class="tnum">&gt;830<em>kg</em></b><span>极速峰值总载荷</span></div>
+            </div>
+          </div>
+
+          <div class="xx-panel" data-xx-panel="fxxk" hidden>
+            <h3 class="sec-heading">1,050&nbsp;cv 客户赛道测试车</h3>
+            <p class="sec-sub">2014&nbsp;年 12 月阿布扎比首发，限量 40&nbsp;台。6.3L V12 达 137&nbsp;cv/L（860&nbsp;cv @ 9,200&nbsp;rpm、750 N·m），配 140&nbsp;kW（190&nbsp;cv）电机输出 1,050&nbsp;cv。</p>
+            <div class="xx-triad">
+              <div class="xx-stat"><b class="tnum">1,050<em>cv</em></b><span>860 V12 + 190 电机</span></div>
+              <div class="xx-stat"><b class="tnum">40<em>台</em></b><span>2&nbsp;年期测试配额</span></div>
+              <div class="xx-stat"><b class="tnum">750<em>N·m</em></b><span>V12 独立峰值扭矩</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arch-plates-2up-wrap">
+    <div class="wrap">
+      <div class="arch-plates-2up">
+        <figure class="arch-plate" tabindex="0" role="button" data-lightbox data-lightbox-dark
+          data-lightbox-src="assets/img/fxxkevo-front-track-1600.webp"
+          data-lightbox-alt="FXX K Evo 赛道正面双层碳纤维前唇及侧风刀"
+          data-lightbox-cap="FXX K Evo 前部套件 — 双层前唇、侧风刀使前轴下压力提升 10%">
+          <div class="arch-plate__frame reveal-curtain">
+            <img src="assets/img/fxxkevo-front-track-1600.webp" srcset="assets/img/fxxkevo-front-track-900.webp 900w, assets/img/fxxkevo-front-track-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 46vw" width="1600" height="900" alt="FXX K Evo 赛道正面双层碳纤维前唇及侧风刀" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span>前轴空力组件</span>
+            <p>双层前唇、侧风刀配合新保险杠导流槽，前后轴下压力各提升 10%。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="arch-plate" tabindex="0" role="button" data-lightbox data-lightbox-dark
+          data-lightbox-src="assets/img/fxxkevo-wheel-1600.webp"
+          data-lightbox-alt="FXX K Evo 集成式方向盘及 6.5 英寸遥测屏"
+          data-lightbox-cap="FXX K Evo 方向盘 — 集成四档 KERS 旋钮及 6.5 英寸遥测屏">
+          <div class="arch-plate__frame reveal-curtain">
+            <img src="assets/img/fxxkevo-wheel-1600.webp" srcset="assets/img/fxxkevo-wheel-900.webp 900w, assets/img/fxxkevo-wheel-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 46vw" width="1600" height="900" alt="FXX K Evo 集成式方向盘及 6.5 英寸遥测屏" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span>F1 方向盘 · 6.5 英寸遥测屏</span>
+            <p>集成换挡拨片、6.5 英寸遥测屏与四档 KERS 旋钮，切换 Qualify、Long Run、Manual Boost、Fast Charge。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4-Slide Corse Clienti Track Filmstrip (Captions Below 16:10 Frame) -->
+  <div class="imax-carousel-wrap">
+    <div class="wrap imax-head">
+      <p class="imax-head__hint">Corse Clienti 赛道测试档案</p>
+      <div class="carousel-ctrl">
+        <button class="carousel-btn" id="imaxPrevBtn" type="button" aria-label="上一幕">←</button>
+        <span class="carousel-count tnum" id="imaxCounter">01 / 04</span>
+        <button class="carousel-btn" id="imaxNextBtn" type="button" aria-label="下一幕">→</button>
+        <button class="carousel-btn carousel-btn--play" id="imaxPlayBtn" type="button"
+          aria-pressed="false"
+          aria-label="暂停画廊自动播放"
+          data-lbl-pause="暂停画廊自动播放"
+          data-lbl-play="继续画廊自动播放">
+          <svg class="icon-pause" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+            <rect x="2" y="1.5" width="2.5" height="9" fill="currentColor"></rect>
+            <rect x="7.5" y="1.5" width="2.5" height="9" fill="currentColor"></rect>
+          </svg>
+          <svg class="icon-play" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+            <polygon points="2.5,1.5 10.5,6 2.5,10.5" fill="currentColor"></polygon>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="wrap"><div class="imax-progress" aria-hidden="true"><i id="imaxProgressBar"></i></div></div>
+
+    <div class="imax-track" id="imaxTrack">
+      <figure class="imax-slide" tabindex="0" role="button" data-lightbox data-lightbox-dark
+        data-lightbox-src="assets/img/fxxkevo-70-overhead-1200.webp"
+        data-lightbox-alt="70 号银色 FXX K Evo 在赛道上的高位俯视角"
+        data-lightbox-cap="01 · 2017 FXX K Evo — 顶部纵鳍与双片固定尾翼在 200 km/h 时产生 640 kg 下压力。">
+        <div class="imax-slide__frame">
+          <img src="assets/img/fxxkevo-70-overhead-1200.webp" srcset="assets/img/fxxkevo-70-overhead-800.webp 800w, assets/img/fxxkevo-70-overhead-1200.webp 1200w" sizes="76vw" width="1200" height="1080" alt="70 号银色 FXX K Evo 在赛道上的高位俯视角" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="imax-slide__cap--below">
+          <span>2017 · FXX K EVO #70</span>
+          <h3>顶部纵鳍 · 双片固定尾翼</h3>
+          <p>200&nbsp;km/h 下压力达 640&nbsp;kg，极速状态总下压力超 830&nbsp;kg。</p>
+        </figcaption>
+      </figure>
+
+      <figure class="imax-slide" tabindex="0" role="button" data-lightbox data-lightbox-dark
+        data-lightbox-src="assets/img/fxxkevo-blue-apex-1165.webp"
+        data-lightbox-alt="25 号蓝色 FXX K Evo 高速通过弯道路肩"
+        data-lightbox-cap="02 · 2017 SLICK TYRES — 搭载倍耐力前 285/650 R19、后 345/725 R20 赛道光头胎。">
+        <div class="imax-slide__frame">
+          <img src="assets/img/fxxkevo-blue-apex-1165.webp" srcset="assets/img/fxxkevo-blue-apex-780.webp 780w, assets/img/fxxkevo-blue-apex-1165.webp 1165w" sizes="76vw" width="1165" height="1080" alt="25 号蓝色 FXX K Evo 高速通过弯道路肩" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="imax-slide__cap--below">
+          <span>2017 · SLICK TYRES</span>
+          <h3>倍耐力赛道光头胎</h3>
+          <p>装配前 285/650 R19、后 345/725 R20 光头胎，承接 Evo 套件附加的纵横向载荷。</p>
+        </figcaption>
+      </figure>
+
+      <figure class="imax-slide" tabindex="0" role="button" data-lightbox data-lightbox-dark
+        data-lightbox-src="assets/img/fxxkevo-stealth-top-1274.webp"
+        data-lightbox-alt="哑光黑涂装 FXX K Evo 垂直俯视行驶画面"
+        data-lightbox-cap="03 · 2017 UNDERBODY — 车底涡流发生器贡献新增下压力的 30%，扩散器效率提升 5%。">
+        <div class="imax-slide__frame">
+          <img src="assets/img/fxxkevo-stealth-top-1274.webp" srcset="assets/img/fxxkevo-stealth-top-850.webp 850w, assets/img/fxxkevo-stealth-top-1274.webp 1274w" sizes="76vw" width="1274" height="1080" alt="哑光黑涂装 FXX K Evo 垂直俯视行驶画面" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="imax-slide__cap--below">
+          <span>2017 · UNDERBODY</span>
+          <h3>车底涡流 · 尾部扩散器</h3>
+          <p>车底涡流发生器贡献新增下压力 30%，尾部扩散器气动效率同步提升 5%。</p>
+        </figcaption>
+      </figure>
+
+      <figure class="imax-slide" tabindex="0" role="button" data-lightbox data-lightbox-dark
+        data-lightbox-src="assets/img/fxxkevo-grid-pack-1258.webp"
+        data-lightbox-alt="多台 FXX K、FXX K Evo 客户测试车在直道编队行驶"
+        data-lightbox-cap="04 · 2015–2018 CORSE CLIENTI — 40 台客户测试车在国际赛道完成两年期数据采集。">
+        <div class="imax-slide__frame">
+          <img src="assets/img/fxxkevo-grid-pack-1258.webp" srcset="assets/img/fxxkevo-grid-pack-840.webp 840w, assets/img/fxxkevo-grid-pack-1258.webp 1258w" sizes="76vw" width="1258" height="1080" alt="多台 FXX K、FXX K Evo 客户测试车在直道编队行驶" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="imax-slide__cap--below">
+          <span>2015–2018 · CORSE CLIENTI</span>
+          <h3>Corse Clienti 两年测试</h3>
+          <p>40&nbsp;台非竞赛客户测试车在多条国际赛道持续采集混动输出与高下压力底盘实测数据。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     09. #specs · 4-Model Strip, Verified Spec Ledger & Epilogue
+     ========================================================================= -->
+<section class="specs-section" id="specs">
+  <div class="wrap">
+    <h2 class="sec-heading reveal-fade">技术规格</h2>
+
+    <div class="modes-row hairline-draw reveal-stagger" role="group" aria-label="LaFerrari 家族四款车型摘要">
+      <button class="mode-row-btn is-active" type="button">
+        <h3>LaFerrari · 2013</h3>
+        <p>硬顶公路版，限量 499&nbsp;台另加第 500&nbsp;台义拍孤品（700&nbsp;万美元）。6.3L V12 + HY-KERS 综合 963&nbsp;cv，Fiorano 单圈 1:19.70。</p>
+      </button>
+      <button class="mode-row-btn" type="button">
+        <h3>Aperta · 2016</h3>
+        <p>70&nbsp;周年敞篷版，限量 209&nbsp;台。标配碳纤硬顶与软顶，抗扭刚度与风阻持平硬顶版，末台拍出 830&nbsp;万欧元。</p>
+      </button>
+      <button class="mode-row-btn" type="button">
+        <h3>FXX K · 2014</h3>
+        <p>非公路亦非竞赛用客户测试车，限量 40&nbsp;台。V12&nbsp;升至 860&nbsp;cv、电机 190&nbsp;cv，合计 1,050&nbsp;cv，配备四档 Manettino。</p>
+      </button>
+      <button class="mode-row-btn" type="button">
+        <h3>FXX K Evo · 2017</h3>
+        <p>面向已交付 FXX K 的空力升级套件，轴距 2,665&nbsp;mm。下压力较 FXX K 提升 23%、较公路版提升 75%，极速总载荷超 830&nbsp;kg。</p>
+      </button>
+    </div>
+
+    <div class="ledger-bar reveal-fade">
+      <div class="stage-tabs" role="tablist" aria-label="技术规格分类筛选">
+        <button class="stage-tab spec-tab is-active" type="button" role="tab" aria-selected="true" data-cat="all">全部参数</button>
+        <button class="stage-tab spec-tab" type="button" role="tab" aria-selected="false" data-cat="power">动力混动</button>
+        <button class="stage-tab spec-tab" type="button" role="tab" aria-selected="false" data-cat="aero">气动性能</button>
+        <button class="stage-tab spec-tab" type="button" role="tab" aria-selected="false" data-cat="dims">尺寸底盘</button>
+        <button class="stage-tab spec-tab" type="button" role="tab" aria-selected="false" data-cat="prod">配额序列</button>
+      </div>
+
+      <div class="ledger-grid">
+        <div class="ledger-item" data-cat="power"><span>内燃机架构 · 排量</span><b class="tnum">65° 自然吸气 V12 · 6,262<em>cc</em></b></div>
+        <div class="ledger-item" data-cat="power"><span>缸径 × 冲程 / 压缩比</span><b class="tnum">94 × 75.2<em>mm</em> / 13.5:1</b></div>
+        <div class="ledger-item" data-cat="power"><span>公路版 V12 峰值 · 红线</span><b class="tnum">800<em>cv</em> @ 9,000<em>rpm</em>（红线 9,250<em>rpm</em>）</b></div>
+        <div class="ledger-item" data-cat="power"><span>公路版 V12 扭矩 / 升功率</span><b class="tnum">700<em>N·m</em> @ 6,750<em>rpm</em> / 128<em>cv/L</em></b></div>
+        <div class="ledger-item" data-cat="power"><span>HY-KERS 电机 · 综合输出</span><b class="tnum">120<em>kW</em> (163<em>cv</em>) · 综合 963<em>cv</em> / &gt;900<em>N·m</em></b></div>
+        <div class="ledger-item" data-cat="power"><span>FXX K 赛道版动力拆解</span><b class="tnum">860<em>cv</em> V12 (137<em>cv/L</em>) + 190<em>cv</em> 电机 = 1,050<em>cv</em></b></div>
+        <div class="ledger-item" data-cat="power"><span>变速箱架构</span><b class="tnum">7&nbsp;速 F1 双离合变速器 (DCT)</b></div>
+        <div class="ledger-item" data-cat="power"><span>油耗降幅 · 排放指标</span><b class="tnum">油耗降 40% · CO₂ 340<em>g/km</em></b></div>
+
+        <div class="ledger-item" data-cat="aero"><span>0–100 / 0–200 / 0–300&nbsp;km/h</span><b class="tnum">2.9<em>s</em> · &lt;7.0<em>s</em> · 15<em>s</em></b></div>
+        <div class="ledger-item" data-cat="aero"><span>极速 · Fiorano 单圈</span><b class="tnum">&gt;350<em>km/h</em> · 1:19.70（较 Enzo 快 5<em>s</em>）</b></div>
+        <div class="ledger-item" data-cat="aero"><span>公路版气动效率 · 增益</span><b class="tnum">接近 3.0 · 冲压 +5<em>cv</em> · 制动 −30<em>m</em></b></div>
+        <div class="ledger-item" data-cat="aero"><span>FXX K Evo 下压力增幅</span><b class="tnum">+23%（对 FXX K）· +75%（对公路版）</b></div>
+        <div class="ledger-item" data-cat="aero"><span>FXX K Evo 实测载荷</span><b class="tnum">640<em>kg</em> @ 200<em>km/h</em> · &gt;830<em>kg</em> 极速</b></div>
+        <div class="ledger-item" data-cat="aero"><span>Evo 涡流 · 扩散器</span><b class="tnum">涡流贡献 +30% 新增载荷 · 扩散器 +5%</b></div>
+
+        <div class="ledger-item" data-cat="dims"><span>公路尺寸 · 轴距</span><b class="tnum">4,702 × 1,992 × 1,116<em>mm</em> · 轴距 2,650<em>mm</em></b></div>
+        <div class="ledger-item" data-cat="dims"><span>碳纤单体壳 · 配重</span><b class="tnum">Rory Byrne 主导 · 41:59 配重 · 重心 −35<em>mm</em> · 电池 60<em>kg</em></b></div>
+        <div class="ledger-item" data-cat="dims"><span>轮胎规格</span><b class="tnum">P-Zero 265/30 R19 · 345/30 R20（XX: 285/650 · 345/725）</b></div>
+        <div class="ledger-item" data-cat="dims"><span>Brembo 制动系统</span><b class="tnum">碳陶瓷盘 · 前 398×223×36<em>mm</em> · 后 380×253×34<em>mm</em></b></div>
+
+        <div class="ledger-item" data-cat="prod"><span>FXX K 尺寸 · Evo 轴距</span><b class="tnum">4,896 × 2,051 × 1,116<em>mm</em> · 轴距 2,650<em>mm</em> (Evo 2,665<em>mm</em>)</b></div>
+        <div class="ledger-item" data-cat="prod"><span>整车干重（官方口径）</span><b class="tnum">官方未公布整备 / 干重数值</b></div>
+        <div class="ledger-item" data-cat="prod"><span>公路配额 · 拍场记录</span><b class="tnum">499+1 硬顶 ($7M) · 209 Aperta (€8.3M) · 共 708&nbsp;台</b></div>
+        <div class="ledger-item" data-cat="prod"><span>XX 项目 · 旗舰接续</span><b class="tnum">40&nbsp;台 FXX K · 2018 停产 · 2024 F80 接续</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Bleed Epilogue Stage -->
+  <div class="epilogue-stage">
+    <img data-parallax src="assets/img/aperta-tail-macro-1200.webp" srcset="assets/img/aperta-tail-macro-760.webp 760w, assets/img/aperta-tail-macro-1200.webp 1200w" sizes="100vw" width="1200" height="1083" alt="LaFerrari Aperta 尾部灯组及翼子板反光细节" loading="lazy" decoding="async">
+    <div class="epilogue-stage__veil" aria-hidden="true"></div>
+    <div class="epilogue-stage__inner reveal-fade">
+      <h2 class="sec-heading">2013 – 2018 · 马拉内罗</h2>
+      <p class="sec-sub">公路版共生产 708&nbsp;台（499&nbsp;台硬顶、209&nbsp;台 Aperta），2024&nbsp;年由 F80 接续旗舰序列。</p>
+      <div class="epilogue-actions">
+        <a class="official-btn" href="#hykers">进入 HY-KERS 遥测台</a>
+        <a class="official-btn official-btn--outline" href="https://www.hypercar.site" target="_blank" rel="noopener">HYPERCAR.SITE 门户</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="portal-bar" href="https://www.hypercar.site" target="_blank" rel="noopener" aria-label="前往 HYPERCAR.SITE 门户">HYPERCAR.SITE →</a>
+      <nav class="footer-links" aria-label="站内章节导航">
+        <a href="#manifesto">项目传承</a>
+        <a href="#design">造型设计</a>
+        <a href="#hykers">HY-KERS 遥测</a>
+        <a href="#aero">空气动力学</a>
+        <a href="#monocoque">单体壳座舱</a>
+        <a href="#aperta">Aperta</a>
+        <a href="#xx-programme">FXX K / Evo</a>
+        <a href="#specs">技术规格</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>FERRARI LaFERRARI · 2013–2018 · 马拉内罗</span>
+      <span>数据源自法拉利官方技术档案 · <a lang="en" hreflang="en" href="en.html">English</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=70cb429c" defer></script>
+<script src="js/interactive.js?v=251fd4a1" defer></script>
+<script src="js/hykers.js?v=75ad5308" defer></script>
+<script src="shared/v1/motion.js?v=f78677cf" defer></script>
+</body>
+</html>

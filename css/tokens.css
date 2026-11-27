@@ -1,0 +1,90 @@
+/* ==========================================================================
+   LaFerrari Redesign V2 — Monumental Flagship Design Tokens
+   95% Monochrome Architecture (Obsidian #050506 / Pure White #FFFFFF)
+   + 5% Silk Rosso Scuderia (#D91414)
+   ========================================================================== */
+
+@font-face {
+  font-family: "Ferrari Sans";
+  src: url("../fonts/Ferrari-SansRegular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ferrari Sans";
+  src: url("../fonts/Ferrari-SansMedium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../fonts/NotoSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("../fonts/NotoSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Core Polarity Surfaces */
+  --bg-dark: #050506;
+  --bg-void: #000000;
+  --bg-light: #FFFFFF;
+  --bg-light-soft: #F5F5F2;
+
+  /* Ink */
+  --ink-light: rgba(255, 255, 255, 0.96);
+  --ink-light-dim: rgba(255, 255, 255, 0.68);
+  --ink-light-muted: rgba(255, 255, 255, 0.44);
+
+  --ink-dark: #0B0D11;
+  --ink-dark-dim: rgba(11, 13, 17, 0.68);
+  --ink-dark-muted: rgba(11, 13, 17, 0.45);
+
+  /* Active Theme Defaults (Dark) */
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+
+  /* 5% Silk Rosso Scuderia & Telemetry Accents */
+  --rosso: #D91414;
+  --rosso-hot: #F2261F;
+  --kers-silver: #8FA4B8;
+  --accent: var(--rosso-hot);
+
+  /* Hairlines */
+  --line-dark: rgba(255, 255, 255, 0.11);
+  --line-light: rgba(11, 13, 17, 0.12);
+
+  /* Typography */
+  --font-display: "Ferrari Sans", "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-body: "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+
+  /* Geometry */
+  --wrap-max: 1320px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --header-h: 72px;
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="light"] {
+  --ink: var(--ink-dark);
+  --ink-dim: var(--ink-dark-dim);
+  --ink-muted: var(--ink-dark-muted);
+  --accent: var(--rosso);
+}
